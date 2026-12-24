@@ -1,0 +1,3962 @@
+{
+ "chunks": [
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-001.mp3",
+   "duration": 163.6,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-002.mp3",
+   "duration": 69.9,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-003.mp3",
+   "duration": 75.9,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-004.mp3",
+   "duration": 105.9,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-005.mp3",
+   "duration": 58.9,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-006.mp3",
+   "duration": 81.0,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-007.mp3",
+   "duration": 161.3,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-008.mp3",
+   "duration": 117.6,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-009.mp3",
+   "duration": 67.8,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-010.mp3",
+   "duration": 124.7,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-011.mp3",
+   "duration": 152.1,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-012.mp3",
+   "duration": 141.6,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-eecom-013.mp3",
+   "duration": 63.6,
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-001.mp3",
+   "duration": 147.5,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-002.mp3",
+   "duration": 140.3,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-003.mp3",
+   "duration": 113.2,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-004.mp3",
+   "duration": 147.2,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-005.mp3",
+   "duration": 86.7,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-006.mp3",
+   "duration": 61.3,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-007.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-008.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-009.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-010.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-011.mp3",
+   "duration": 160.7,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-012.mp3",
+   "duration": 107.1,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-013.mp3",
+   "duration": 166.6,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-014.mp3",
+   "duration": 161.8,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-015.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-016.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-017.mp3",
+   "duration": 63.2,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-019.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 2
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-020.mp3",
+   "duration": 135.3,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 2
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-021.mp3",
+   "duration": 65.6,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 2
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-022.mp3",
+   "duration": 137.1,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 2
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-problem-023.mp3",
+   "duration": 115.5,
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "loops": 2
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-001.mp3",
+   "duration": 109.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-002.mp3",
+   "duration": 136.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-003.mp3",
+   "duration": 96.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-004.mp3",
+   "duration": 89.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-005.mp3",
+   "duration": 157.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-006.mp3",
+   "duration": 158.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-007.mp3",
+   "duration": 111.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-008.mp3",
+   "duration": 85.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-009.mp3",
+   "duration": 133.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-010.mp3",
+   "duration": 69.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-011.mp3",
+   "duration": 161.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-012.mp3",
+   "duration": 85.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-013.mp3",
+   "duration": 118.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-801-014.mp3",
+   "duration": 88.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-011.mp3",
+   "duration": 67.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-032.mp3",
+   "duration": 171.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-035.mp3",
+   "duration": 169.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-037.mp3",
+   "duration": 164.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-038.mp3",
+   "duration": 126.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-039.mp3",
+   "duration": 89.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-040.mp3",
+   "duration": 153.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-041.mp3",
+   "duration": 61.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-042.mp3",
+   "duration": 112.5,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-045.mp3",
+   "duration": 99.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-051.mp3",
+   "duration": 142.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-052.mp3",
+   "duration": 136.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-053.mp3",
+   "duration": 69.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-055.mp3",
+   "duration": 129.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-057.mp3",
+   "duration": 159.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-059.mp3",
+   "duration": 160.5,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-005.mp3",
+   "duration": 60.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-006.mp3",
+   "duration": 163.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-017.mp3",
+   "duration": 144.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-018.mp3",
+   "duration": 68.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-019.mp3",
+   "duration": 59.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-021.mp3",
+   "duration": 115.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-022.mp3",
+   "duration": 70.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-047.mp3",
+   "duration": 143.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-056.mp3",
+   "duration": 139.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-057.mp3",
+   "duration": 93.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-058.mp3",
+   "duration": 110.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-060.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-062.mp3",
+   "duration": 99.5,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-063.mp3",
+   "duration": 151.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-066.mp3",
+   "duration": 115.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-067.mp3",
+   "duration": 125.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-068.mp3",
+   "duration": 116.5,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-071.mp3",
+   "duration": 88.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-003.mp3",
+   "duration": 161.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-004.mp3",
+   "duration": 102.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-005.mp3",
+   "duration": 170.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-008.mp3",
+   "duration": 163.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-012.mp3",
+   "duration": 163.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-017.mp3",
+   "duration": 60.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-023.mp3",
+   "duration": 160.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-024.mp3",
+   "duration": 158.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-025.mp3",
+   "duration": 149.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-026.mp3",
+   "duration": 171.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-027.mp3",
+   "duration": 130.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-037.mp3",
+   "duration": 66.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-040.mp3",
+   "duration": 71.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-042.mp3",
+   "duration": 58.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-044.mp3",
+   "duration": 166.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-045.mp3",
+   "duration": 88.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-001.mp3",
+   "duration": 61.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-005.mp3",
+   "duration": 133.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-006.mp3",
+   "duration": 65.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-010.mp3",
+   "duration": 143.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-011.mp3",
+   "duration": 113.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-012.mp3",
+   "duration": 134.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-029.mp3",
+   "duration": 169.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-031.mp3",
+   "duration": 79.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-032.mp3",
+   "duration": 73.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-034.mp3",
+   "duration": 153.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-038.mp3",
+   "duration": 153.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-047.mp3",
+   "duration": 120.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-060.mp3",
+   "duration": 137.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-061.mp3",
+   "duration": 143.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-062.mp3",
+   "duration": 104.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-069.mp3",
+   "duration": 117.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-770-070.mp3",
+   "duration": 110.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-019.mp3",
+   "duration": 65.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-022.mp3",
+   "duration": 85.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-024.mp3",
+   "duration": 71.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-030.mp3",
+   "duration": 93.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-035.mp3",
+   "duration": 144.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-039.mp3",
+   "duration": 144.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-045.mp3",
+   "duration": 71.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-048.mp3",
+   "duration": 75.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-053.mp3",
+   "duration": 98.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-059.mp3",
+   "duration": 108.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-060.mp3",
+   "duration": 74.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-061.mp3",
+   "duration": 57.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-062.mp3",
+   "duration": 62.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-070.mp3",
+   "duration": 117.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-071.mp3",
+   "duration": 118.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-072.mp3",
+   "duration": 64.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-074.mp3",
+   "duration": 130.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-075.mp3",
+   "duration": 113.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-079.mp3",
+   "duration": 71.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-080.mp3",
+   "duration": 126.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-780-081.mp3",
+   "duration": 89.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-001.mp3",
+   "duration": 122.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-002.mp3",
+   "duration": 139.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-003.mp3",
+   "duration": 108.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-004.mp3",
+   "duration": 109.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-005.mp3",
+   "duration": 80.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-006.mp3",
+   "duration": 118.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-008.mp3",
+   "duration": 78.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-039.mp3",
+   "duration": 61.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-040.mp3",
+   "duration": 112.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-076.mp3",
+   "duration": 140.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-084.mp3",
+   "duration": 123.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-085.mp3",
+   "duration": 152.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-086.mp3",
+   "duration": 138.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-087.mp3",
+   "duration": 128.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-088.mp3",
+   "duration": 82.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-089.mp3",
+   "duration": 124.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-790-090.mp3",
+   "duration": 160.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-001.mp3",
+   "duration": 84.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-003.mp3",
+   "duration": 161.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-004.mp3",
+   "duration": 147.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-005.mp3",
+   "duration": 113.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-006.mp3",
+   "duration": 125.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-008.mp3",
+   "duration": 142.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-009.mp3",
+   "duration": 129.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-016.mp3",
+   "duration": 145.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-028.mp3",
+   "duration": 81.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-030.mp3",
+   "duration": 100.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-031.mp3",
+   "duration": 151.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-037.mp3",
+   "duration": 110.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-038.mp3",
+   "duration": 70.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-055.mp3",
+   "duration": 158.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-058.mp3",
+   "duration": 66.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-061.mp3",
+   "duration": 141.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-800-063.mp3",
+   "duration": 162.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-001.mp3",
+   "duration": 63.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-002.mp3",
+   "duration": 129.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-003.mp3",
+   "duration": 116.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-007.mp3",
+   "duration": 157.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-008.mp3",
+   "duration": 160.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-009.mp3",
+   "duration": 66.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-010.mp3",
+   "duration": 150.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-012.mp3",
+   "duration": 116.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-013.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-018.mp3",
+   "duration": 145.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-019.mp3",
+   "duration": 146.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-021.mp3",
+   "duration": 123.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-029.mp3",
+   "duration": 138.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-034.mp3",
+   "duration": 156.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-038.mp3",
+   "duration": 94.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-810-039.mp3",
+   "duration": 157.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-414-t3-013.mp3",
+   "duration": 153.7,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 414",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-414-t3-015.mp3",
+   "duration": 56.8,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 414",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-414-t3-019.mp3",
+   "duration": 59.3,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 414",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-414-t3-020.mp3",
+   "duration": 99.2,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 414",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-414-t3-021.mp3",
+   "duration": 95.4,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 414",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-414-t3-023.mp3",
+   "duration": 60.8,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 414",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-414-t3-030.mp3",
+   "duration": 134.6,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 414",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-415-t3-102.mp3",
+   "duration": 158.9,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 415",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-415-t3-112.mp3",
+   "duration": 118.0,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 415",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-415-t3-115.mp3",
+   "duration": 129.5,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 415",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-415-t3-116.mp3",
+   "duration": 171.3,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 415",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-415-t3-117.mp3",
+   "duration": 162.6,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 415",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-415-t3-127.mp3",
+   "duration": 105.2,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 415",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-415-t3-131.mp3",
+   "duration": 169.7,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 415",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-046.mp3",
+   "duration": 99.7,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-053.mp3",
+   "duration": 157.0,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-057.mp3",
+   "duration": 108.2,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-059.mp3",
+   "duration": 75.0,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-060.mp3",
+   "duration": 137.6,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-062.mp3",
+   "duration": 101.1,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-069.mp3",
+   "duration": 155.4,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-070.mp3",
+   "duration": 151.1,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-071.mp3",
+   "duration": 93.5,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-074.mp3",
+   "duration": 135.3,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-082.mp3",
+   "duration": 122.3,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-084.mp3",
+   "duration": 159.6,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-085.mp3",
+   "duration": 56.5,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-086.mp3",
+   "duration": 127.6,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-087.mp3",
+   "duration": 140.6,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-088.mp3",
+   "duration": 86.7,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-089.mp3",
+   "duration": 127.3,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-090.mp3",
+   "duration": 169.8,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-091.mp3",
+   "duration": 131.9,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-092.mp3",
+   "duration": 80.4,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-094.mp3",
+   "duration": 164.5,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-095.mp3",
+   "duration": 117.4,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-096.mp3",
+   "duration": 139.5,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-143.mp3",
+   "duration": 135.6,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-144.mp3",
+   "duration": 58.4,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-426-t3-168.mp3",
+   "duration": 59.9,
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-003.mp3",
+   "duration": 135.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-005.mp3",
+   "duration": 95.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-007.mp3",
+   "duration": 120.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-009.mp3",
+   "duration": 130.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-010.mp3",
+   "duration": 59.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-012.mp3",
+   "duration": 58.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-013.mp3",
+   "duration": 57.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-014.mp3",
+   "duration": 130.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-015.mp3",
+   "duration": 155.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-018.mp3",
+   "duration": 89.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-019.mp3",
+   "duration": 122.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-020.mp3",
+   "duration": 69.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-024.mp3",
+   "duration": 131.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-026.mp3",
+   "duration": 97.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-027.mp3",
+   "duration": 112.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-028.mp3",
+   "duration": 91.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-029.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-030.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-031.mp3",
+   "duration": 134.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-034.mp3",
+   "duration": 69.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-036.mp3",
+   "duration": 161.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-043.mp3",
+   "duration": 66.5,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-044.mp3",
+   "duration": 87.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-046.mp3",
+   "duration": 149.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-047.mp3",
+   "duration": 127.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-048.mp3",
+   "duration": 152.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-049.mp3",
+   "duration": 132.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-050.mp3",
+   "duration": 135.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-787-054.mp3",
+   "duration": 131.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-002.mp3",
+   "duration": 100.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-005.mp3",
+   "duration": 144.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-006.mp3",
+   "duration": 130.5,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-008.mp3",
+   "duration": 129.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-009.mp3",
+   "duration": 126.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-010.mp3",
+   "duration": 161.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-011.mp3",
+   "duration": 141.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-012.mp3",
+   "duration": 53.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-013.mp3",
+   "duration": 147.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-014.mp3",
+   "duration": 108.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-015.mp3",
+   "duration": 94.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-016.mp3",
+   "duration": 60.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-017.mp3",
+   "duration": 160.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-018.mp3",
+   "duration": 158.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-019.mp3",
+   "duration": 60.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-021.mp3",
+   "duration": 59.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-022.mp3",
+   "duration": 110.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-023.mp3",
+   "duration": 155.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-024.mp3",
+   "duration": 111.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-025.mp3",
+   "duration": 93.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-026.mp3",
+   "duration": 75.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-027.mp3",
+   "duration": 69.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-028.mp3",
+   "duration": 157.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-029.mp3",
+   "duration": 142.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-030.mp3",
+   "duration": 120.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-043.mp3",
+   "duration": 85.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-045.mp3",
+   "duration": 123.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-053.mp3",
+   "duration": 140.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-057.mp3",
+   "duration": 131.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-788-064.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-004.mp3",
+   "duration": 142.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-007.mp3",
+   "duration": 124.5,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-009.mp3",
+   "duration": 126.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-013.mp3",
+   "duration": 84.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-014.mp3",
+   "duration": 75.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-015.mp3",
+   "duration": 129.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-016.mp3",
+   "duration": 61.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-027.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-033.mp3",
+   "duration": 137.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-034.mp3",
+   "duration": 84.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-035.mp3",
+   "duration": 134.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-036.mp3",
+   "duration": 113.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-037.mp3",
+   "duration": 99.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-038.mp3",
+   "duration": 141.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-040.mp3",
+   "duration": 128.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-042.mp3",
+   "duration": 68.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-043.mp3",
+   "duration": 66.8,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-044.mp3",
+   "duration": 125.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-045.mp3",
+   "duration": 139.9,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-048.mp3",
+   "duration": 137.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-049.mp3",
+   "duration": 85.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-051.mp3",
+   "duration": 75.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-052.mp3",
+   "duration": 157.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-054.mp3",
+   "duration": 69.4,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-055.mp3",
+   "duration": 107.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-061.mp3",
+   "duration": 165.6,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-069.mp3",
+   "duration": 145.1,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-070.mp3",
+   "duration": 119.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-072.mp3",
+   "duration": 168.7,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-789-079.mp3",
+   "duration": 167.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-015.mp3",
+   "duration": 118.5,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-020.mp3",
+   "duration": 173.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-021.mp3",
+   "duration": 54.3,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-022.mp3",
+   "duration": 129.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-038.mp3",
+   "duration": 137.2,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo13-795-039.mp3",
+   "duration": 140.0,
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-001.mp3",
+   "duration": 86.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-003.mp3",
+   "duration": 79.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-010.mp3",
+   "duration": 139.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-011.mp3",
+   "duration": 142.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-012.mp3",
+   "duration": 106.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-013.mp3",
+   "duration": 154.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-014.mp3",
+   "duration": 61.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-015.mp3",
+   "duration": 69.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-019.mp3",
+   "duration": 55.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-022.mp3",
+   "duration": 162.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-025.mp3",
+   "duration": 160.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-036.mp3",
+   "duration": 121.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-037.mp3",
+   "duration": 139.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-038.mp3",
+   "duration": 63.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-042.mp3",
+   "duration": 164.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-043.mp3",
+   "duration": 111.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-046.mp3",
+   "duration": 166.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-053.mp3",
+   "duration": 99.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-054.mp3",
+   "duration": 106.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-074.mp3",
+   "duration": 104.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-781-078.mp3",
+   "duration": 93.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-005.mp3",
+   "duration": 92.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-020.mp3",
+   "duration": 140.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-022.mp3",
+   "duration": 141.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-023.mp3",
+   "duration": 127.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-032.mp3",
+   "duration": 91.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-033.mp3",
+   "duration": 90.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-034.mp3",
+   "duration": 135.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-036.mp3",
+   "duration": 76.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-051.mp3",
+   "duration": 130.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-065.mp3",
+   "duration": 61.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-069.mp3",
+   "duration": 139.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-070.mp3",
+   "duration": 81.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-071.mp3",
+   "duration": 126.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-074.mp3",
+   "duration": 142.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-079.mp3",
+   "duration": 64.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-080.mp3",
+   "duration": 155.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-081.mp3",
+   "duration": 62.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-085.mp3",
+   "duration": 136.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-086.mp3",
+   "duration": 116.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-088.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-089.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-090.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-784-091.mp3",
+   "duration": 63.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-001.mp3",
+   "duration": 126.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-002.mp3",
+   "duration": 122.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-003.mp3",
+   "duration": 167.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-004.mp3",
+   "duration": 72.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-005.mp3",
+   "duration": 138.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-006.mp3",
+   "duration": 169.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-007.mp3",
+   "duration": 130.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-008.mp3",
+   "duration": 133.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-009.mp3",
+   "duration": 89.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-010.mp3",
+   "duration": 93.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-011.mp3",
+   "duration": 103.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-012.mp3",
+   "duration": 161.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-013.mp3",
+   "duration": 145.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-014.mp3",
+   "duration": 59.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-022.mp3",
+   "duration": 113.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-023.mp3",
+   "duration": 120.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-025.mp3",
+   "duration": 158.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-026.mp3",
+   "duration": 150.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-027.mp3",
+   "duration": 77.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-028.mp3",
+   "duration": 98.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-029.mp3",
+   "duration": 90.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-032.mp3",
+   "duration": 122.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-077.mp3",
+   "duration": 171.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-088.mp3",
+   "duration": 166.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-092.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-785-093.mp3",
+   "duration": 81.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-016.mp3",
+   "duration": 71.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-017.mp3",
+   "duration": 140.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-018.mp3",
+   "duration": 95.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-030.mp3",
+   "duration": 119.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-031.mp3",
+   "duration": 131.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-033.mp3",
+   "duration": 112.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-034.mp3",
+   "duration": 160.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-037.mp3",
+   "duration": 83.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-038.mp3",
+   "duration": 173.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-039.mp3",
+   "duration": 142.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-040.mp3",
+   "duration": 81.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-041.mp3",
+   "duration": 114.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-042.mp3",
+   "duration": 103.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-043.mp3",
+   "duration": 168.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-044.mp3",
+   "duration": 75.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-045.mp3",
+   "duration": 164.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-046.mp3",
+   "duration": 146.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-047.mp3",
+   "duration": 72.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-050.mp3",
+   "duration": 128.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-051.mp3",
+   "duration": 59.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-054.mp3",
+   "duration": 65.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-056.mp3",
+   "duration": 88.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-058.mp3",
+   "duration": 116.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-059.mp3",
+   "duration": 157.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-062.mp3",
+   "duration": 149.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-066.mp3",
+   "duration": 102.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-067.mp3",
+   "duration": 174.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-789-068.mp3",
+   "duration": 63.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-001.mp3",
+   "duration": 133.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-002.mp3",
+   "duration": 124.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-003.mp3",
+   "duration": 157.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-004.mp3",
+   "duration": 102.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-005.mp3",
+   "duration": 120.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-006.mp3",
+   "duration": 141.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-014.mp3",
+   "duration": 142.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-015.mp3",
+   "duration": 149.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-016.mp3",
+   "duration": 95.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-017.mp3",
+   "duration": 95.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-018.mp3",
+   "duration": 108.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-019.mp3",
+   "duration": 149.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-020.mp3",
+   "duration": 126.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-039.mp3",
+   "duration": 115.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-042.mp3",
+   "duration": 163.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-050.mp3",
+   "duration": 102.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-051.mp3",
+   "duration": 149.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-053.mp3",
+   "duration": 94.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-056.mp3",
+   "duration": 85.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-060.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-062.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-063.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-064.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-072.mp3",
+   "duration": 176.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 2
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-791-079.mp3",
+   "duration": 157.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "loops": 2
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-001.mp3",
+   "duration": 137.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-004.mp3",
+   "duration": 147.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-006.mp3",
+   "duration": 71.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-007.mp3",
+   "duration": 137.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-008.mp3",
+   "duration": 123.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-010.mp3",
+   "duration": 108.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-011.mp3",
+   "duration": 113.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-012.mp3",
+   "duration": 174.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-017.mp3",
+   "duration": 165.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-029.mp3",
+   "duration": 139.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-030.mp3",
+   "duration": 94.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-035.mp3",
+   "duration": 168.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-040.mp3",
+   "duration": 136.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-041.mp3",
+   "duration": 164.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-042.mp3",
+   "duration": 125.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-046.mp3",
+   "duration": 152.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-047.mp3",
+   "duration": 103.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-050.mp3",
+   "duration": 157.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-055.mp3",
+   "duration": 174.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-061.mp3",
+   "duration": 61.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-076.mp3",
+   "duration": 70.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-077.mp3",
+   "duration": 144.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-081.mp3",
+   "duration": 140.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-082.mp3",
+   "duration": 141.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-085.mp3",
+   "duration": 86.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-088.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-797-090.mp3",
+   "duration": 153.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-004.mp3",
+   "duration": 99.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-005.mp3",
+   "duration": 69.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-006.mp3",
+   "duration": 120.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-008.mp3",
+   "duration": 116.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-009.mp3",
+   "duration": 137.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-010.mp3",
+   "duration": 165.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-011.mp3",
+   "duration": 68.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-012.mp3",
+   "duration": 157.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-014.mp3",
+   "duration": 145.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-016.mp3",
+   "duration": 154.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-017.mp3",
+   "duration": 132.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-037.mp3",
+   "duration": 62.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-038.mp3",
+   "duration": 121.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-039.mp3",
+   "duration": 105.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-041.mp3",
+   "duration": 161.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-042.mp3",
+   "duration": 169.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-044.mp3",
+   "duration": 94.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-045.mp3",
+   "duration": 169.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-046.mp3",
+   "duration": 70.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-047.mp3",
+   "duration": 165.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-049.mp3",
+   "duration": 90.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-050.mp3",
+   "duration": 78.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-051.mp3",
+   "duration": 145.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-052.mp3",
+   "duration": 110.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-053.mp3",
+   "duration": 116.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-054.mp3",
+   "duration": 107.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-055.mp3",
+   "duration": 74.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-056.mp3",
+   "duration": 153.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-057.mp3",
+   "duration": 88.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-802-076.mp3",
+   "duration": 61.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-001.mp3",
+   "duration": 59.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-002.mp3",
+   "duration": 161.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-003.mp3",
+   "duration": 113.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-004.mp3",
+   "duration": 135.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-005.mp3",
+   "duration": 63.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-006.mp3",
+   "duration": 107.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-007.mp3",
+   "duration": 174.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-008.mp3",
+   "duration": 158.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-018.mp3",
+   "duration": 152.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-024.mp3",
+   "duration": 112.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-025.mp3",
+   "duration": 150.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-027.mp3",
+   "duration": 118.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-029.mp3",
+   "duration": 102.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-030.mp3",
+   "duration": 107.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-031.mp3",
+   "duration": 138.3,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-032.mp3",
+   "duration": 105.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-033.mp3",
+   "duration": 151.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-052.mp3",
+   "duration": 162.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-063.mp3",
+   "duration": 99.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-064.mp3",
+   "duration": 162.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-065.mp3",
+   "duration": 80.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-066.mp3",
+   "duration": 171.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-067.mp3",
+   "duration": 164.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-069.mp3",
+   "duration": 119.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-070.mp3",
+   "duration": 109.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-072.mp3",
+   "duration": 85.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-803-075.mp3",
+   "duration": 155.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-006.mp3",
+   "duration": 90.8,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-007.mp3",
+   "duration": 169.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-008.mp3",
+   "duration": 82.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-009.mp3",
+   "duration": 170.5,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 2
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-021.mp3",
+   "duration": 149.1,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-032.mp3",
+   "duration": 165.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-039.mp3",
+   "duration": 138.9,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-040.mp3",
+   "duration": 124.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-041.mp3",
+   "duration": 147.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-047.mp3",
+   "duration": 62.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-051.mp3",
+   "duration": 120.6,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-052.mp3",
+   "duration": 156.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-054.mp3",
+   "duration": 83.7,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-056.mp3",
+   "duration": 85.4,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-057.mp3",
+   "duration": 163.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-058.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-059.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-060.mp3",
+   "duration": 120.0,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  },
+  {
+   "file": "assets/apollo/loops/apollo17-811-061.mp3",
+   "duration": 155.2,
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "loops": 1
+  }
+ ],
+ "sources": [
+  {
+   "mission": "Apollo 13",
+   "title": "EECOM loop, the accident",
+   "source": "https://archive.org/download/Apollo13Audio/EECOM-Loop-During-Accident.mp3"
+  },
+  {
+   "mission": "Apollo 13",
+   "title": "The \"problem\" tape",
+   "source": "https://archive.org/download/Apollo13Audio/Apollo-13-Problem.mp3"
+  },
+  {
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 787",
+   "source": "https://archive.org/download/Apollo13Audio/787-AAI.mp3"
+  },
+  {
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 789",
+   "source": "https://archive.org/download/Apollo13Audio/789-AAI.mp3"
+  },
+  {
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 795",
+   "source": "https://archive.org/download/Apollo13Audio/795-AAB.mp3"
+  },
+  {
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 414",
+   "source": "https://archive.org/download/Apollo13Audio/414-AAA_TRACK-3.mp3"
+  },
+  {
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 415",
+   "source": "https://archive.org/download/Apollo13Audio/415-AAA_TRACK-3.mp3"
+  },
+  {
+   "mission": "Apollo 13",
+   "title": "Mission control, reel 426",
+   "source": "https://archive.org/download/Apollo13Audio/426-AAA_TRACK-3.mp3"
+  },
+  {
+   "mission": "Apollo 13",
+   "title": "Mission audio, tape 788",
+   "source": "https://archive.org/download/Apollo13Audio/788-AAI.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 801",
+   "source": "https://archive.org/download/Apollo17/801-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 770",
+   "source": "https://archive.org/download/Apollo17/770-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 780",
+   "source": "https://archive.org/download/Apollo17/780-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 790",
+   "source": "https://archive.org/download/Apollo17/790-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 800",
+   "source": "https://archive.org/download/Apollo17/800-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 810",
+   "source": "https://archive.org/download/Apollo17/810-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 781",
+   "source": "https://archive.org/download/Apollo17/781-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 784",
+   "source": "https://archive.org/download/Apollo17/784-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 785",
+   "source": "https://archive.org/download/Apollo17/785-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 789",
+   "source": "https://archive.org/download/Apollo17/789-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 791",
+   "source": "https://archive.org/download/Apollo17/791-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 797",
+   "source": "https://archive.org/download/Apollo17/797-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 802",
+   "source": "https://archive.org/download/Apollo17/802-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 803",
+   "source": "https://archive.org/download/Apollo17/803-AAA.mp3"
+  },
+  {
+   "mission": "Apollo 17",
+   "title": "Mission control, tape 811",
+   "source": "https://archive.org/download/Apollo17/811-AAA.mp3"
+  }
+ ]
+}

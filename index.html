@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04050c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Apoll-hop: Apollo chatter over lo-fi beats</title>
+<meta name="description" content="Focus music: NASA Apollo radio chatter over an endless, procedurally generated lo-fi jazz-hop beat, from inside a pixel-art capsule.">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="canonical" href="https://tunnuz.github.io/apoll-hop/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Apoll-hop">
+<meta property="og:title" content="Apoll-hop: Apollo chatter over lo-fi beats">
+<meta property="og:description" content="Real Apollo 13 and 17 mission radio chatter over an endless lo-fi jazz-hop beat generated in your browser, from inside a pixel-art capsule.">
+<meta property="og:url" content="https://tunnuz.github.io/apoll-hop/">
+<meta property="og:image" content="https://tunnuz.github.io/apoll-hop/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A pixel-art space capsule cabin with two green oscilloscope screens and stars through the window">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=1798109557">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<main>
+  <button id="prev" class="skip" aria-label="Previous beat" title="Previous beat (or the previous-track media key)">
+    <svg viewBox="0 0 24 24"><path d="M6 5h2.5v14H6zM19 5v14L9.5 12z"/></svg>
+  </button>
+  <button id="play" aria-label="Play">
+    <svg viewBox="0 0 24 24" class="icon-play"><path d="M8 5v14l11-7z"/></svg>
+    <svg viewBox="0 0 24 24" class="icon-pause"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+  </button>
+  <button id="next" class="skip" aria-label="Next beat" title="Next beat (or the next-track media key)">
+    <svg viewBox="0 0 24 24"><path d="M15.5 5H18v14h-2.5zM5 5v14l9.5-7z"/></svg>
+  </button>
+  <div id="station" aria-live="polite"></div>
+</main>
+
+<footer>
+  <div id="now" aria-live="polite"></div>
+  <nav>
+    <div id="volume-control">
+      <button id="mute" class="icon" aria-label="Mute" title="Mute (M)">
+        <svg viewBox="0 0 24 24"><path class="body" d="M3 9v6h4l5 5V4L7 9z"/><path class="waves" d="M15.5 8.5a5 5 0 0 1 0 7M18 5.5a9 9 0 0 1 0 13"/><path class="cross" d="M16 9l6 6M22 9l-6 6"/></svg>
+      </button>
+      <input type="range" id="volume" min="0" max="1" step="0.05" aria-label="Volume" title="Volume (up and down arrows)">
+    </div>
+    <button id="about-toggle">about</button>
+    <button id="options-toggle">options</button>
+    <button id="credits-toggle">credits</button>
+    <button id="fullscreen" class="icon" aria-label="Full screen" title="Full screen (F)" hidden>
+      <svg viewBox="0 0 24 24"><path class="enter" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="exit" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>
+    </button>
+  </nav>
+</footer>
+
+<dialog id="welcome" aria-labelledby="welcome-title">
+  <h2 id="welcome-title">Welcome aboard</h2>
+  <p>Apoll-hop is a place to focus. You're sitting in a little capsule drifting through space, listening to the real radio chatter of the Apollo 13 and Apollo 17 missions over a lo-fi jazz-hop beat.</p>
+  <p>The voices are NASA's original mission recordings, cut into short transmissions with quiet stretches in between. The beat is composed live in your browser, so it never repeats.</p>
+  <p class="hint">Press play (or Space) to start. The two screens are the two radio loops: tap one to listen to just that loop. Tap the old radio to change the beat. The tour shows you the rest.</p>
+  <p class="hint">Do you make royalty-free beats you'd like to hear in here? Write to <a href="mailto:apollhop.yoyo382@passinbox.com?subject=Beats%20for%20Apoll-hop">apollhop.yoyo382@passinbox.com</a>.</p>
+  <form method="dialog" class="row"><button value="play" class="primary" autofocus>Start listening</button><button value="tour">Take the tour</button><button value="close">Look around first</button></form>
+  <p id="made-with">Made with <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>, Anthropic's AI model. <span id="version"></span></p>
+</dialog>
+
+<dialog id="tour" aria-labelledby="tour-title" aria-describedby="tour-text">
+  <svg id="tour-mark" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><path class="pen" pathLength="1"/></svg>
+  <div id="tour-card">
+    <h2 id="tour-title"></h2>
+    <p id="tour-text" aria-live="polite"></p>
+    <div class="row"><button id="tour-next" class="primary"></button><button id="tour-back">Back</button><button id="tour-skip">Skip</button><span id="tour-count"></span></div>
+  </div>
+</dialog>
+
+<dialog id="options">
+  <h2>options</h2>
+  <label><input type="checkbox" id="opt-autoSwitch"> <span><b>Auto switch</b><br>When both comm loops talk over each other, the astronaut flips the selector to one of them.</span></label>
+  <label><input type="checkbox" id="opt-sighs"> <span><b>Astronaut sighs</b><br>Every now and then, you (the astronaut) let out a weary sigh.</span></label>
+  <label><input type="checkbox" id="opt-alarm"> <span><b>Proximity alarm</b><br>When a big planet passes close, a red beacon spins and a klaxon beeps.</span></label>
+  <label class="range"><span><b>Voices and beat</b><br>Slide left for more beat, right for more radio.</span>
+    <input type="range" id="opt-balance" min="0" max="1" step="0.05" aria-label="Balance between beat and radio voices"></label>
+  <p class="hint">Space plays and pauses. Tapping the old radio changes the beat, and so do the previous and next media keys in browsers that pass them on. Left and right arrows (or A and D, or J and K) switch between loop A, both loops and loop B; 1, 2 and 0 pick them directly. You can also tap a loop screen to listen to just that loop, and tap it again to hear both. The lever cycles through both, A and B. The up and down arrows change the volume, M mutes and F goes full screen.</p>
+  <form method="dialog"><button>close</button></form>
+</dialog>
+
+<dialog id="credits">
+  <h2>Apoll-hop</h2>
+  <p>The beat is generated live in your browser by a small synthesizer written in Rust and compiled to WebAssembly, and so is the cabin you're sitting in. No two sessions look or sound the same.</p>
+  <p><b>Radio chatter:</b> NASA Apollo mission audio, digitized, cataloged and archived by the Houston Audio Control Room at NASA Johnson Space Center, and hosted by the <a href="https://archive.org/" target="_blank" rel="noopener">Internet Archive</a>. As works of the US Government these recordings are in the public domain. Using them does not imply endorsement by NASA.</p>
+  <p>The tapes were cleaned up (hum, hiss and long dead air removed) and cut into short transmissions. When a tape carries two comm loops, one plays on screen A and the other on screen B; single-loop tapes come in on either screen.</p>
+  <p id="credit-total"></p>
+  <ul id="credit-list"></ul>
+  <div id="custom-credits" hidden>
+    <p><b>Added to this copy:</b></p>
+    <ul id="custom-list"></ul>
+  </div>
+  <p><b>Got beats?</b> If you have royalty-free beats you'd be keen to add, write to <a href="mailto:apollhop.yoyo382@passinbox.com?subject=Beats%20for%20Apoll-hop">apollhop.yoyo382@passinbox.com</a>.</p>
+  <p>Everything else you hear (beat, Quindar tones, sighs, klaxon) is synthesized live. The page code (HTML, JS, CSS) is MIT-licensed.</p>
+  <p><b>Made with AI:</b> the code, the beat engine and the artwork were made with <a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>, Anthropic's AI model. The Apollo recordings are real.</p>
+  <p>Inspired by the wonderful <a href="https://apolloinrealtime.org/" target="_blank" rel="noopener">Apollo in Real Time</a>.</p>
+  <form method="dialog"><button>close</button></form>
+</dialog>
+
+<script type="module" src="main.js?v=1798109557"></script>
+</body>
+</html>
